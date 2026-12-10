@@ -102,7 +102,7 @@ In production LLM agent environments, context provisioning faces compound scalin
 
 ### Install into Hermes Agent
 ```bash
-hermes plugins install Kattegat-crew/hermes_focus_plugin
+hermes plugins install NeuralCrew-Labs/hermes_focus_plugin
 ```
 
 ### CLI Subcommands
